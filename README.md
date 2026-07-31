@@ -103,6 +103,7 @@ informações de segurança.
 | Site | [corumba.digital](https://corumba.digital) |
 | E-mail | [corumba@corumba.digital](mailto:corumba@corumba.digital) |
 | Suporte e atendimento | [+55 96 4141-5550](tel:+559641415550) |
+| WhatsApp | [@corumba — +55 96 4141-5550](https://wa.me/corumba) |
 | Suporte e atendimento | [+55 96 3333-5550](tel:+559633335550) |
 | Instagram | [@corumba.digital](https://instagram.com/corumba.digital) |
 | TikTok | [@corumba.digital](https://tiktok.com/@corumba.digital) |
